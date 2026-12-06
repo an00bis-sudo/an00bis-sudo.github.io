@@ -1,0 +1,69 @@
+---
+layout: page
+title: Schnuppern
+subtitle: Die Pfadi Thierstein kennenlernen
+
+forms:
+  - to: abteilung@pfadithierstein.ch
+    subject: Schnupperanfrage
+    redirect: /
+    form_engine: formspree
+    action: https://formspree.io/f/mpwlrkwe
+    placeholders: true
+    fields:
+      - name: Vorname Kind
+        required: true
+        input_type: text
+        placeholder: Vorname
+
+      - name: Nachname Kind
+        required: true
+        input_type: text
+        placeholder: Nachname
+
+      - name: Jahrgang
+        required: true
+        input_type: text
+
+      - name: Wohnort
+        required: true
+        input_type: text
+
+      - name: Name Eltern
+        required: true
+        input_type: text
+        placeholder: Der volle Name der Mutter oder des Vaters
+
+      - name: E-Mail
+        required: true
+        input_type: email
+        placeholder: E-Mail Adresse
+
+      - name: Handynummer
+        required: true
+        input_type: text
+        placeholder: Handynummer, die während dem Schnuppertermin erreichbar ist
+
+      - name: Schnuppertermin
+        required: true
+        input_type: text
+        placeholder: Wann möchtest du uns besuchen?
+
+      - name: Bemerkungen
+        required: false
+        input_type: textarea
+        required: false
+        placeholder: Optionale Mitteilung an das Leitungsteam
+
+      - name: Absenden
+        required: true
+        input_type: submit
+        placeholder: Absenden
+
+---
+
+<!--<h1>{{ page.forms[0].subject }}</h1>-->
+<br>
+{% if page.forms[0] %}{% include form.html form="1" %}{% endif %}
+<br>
+Geschnuppert werden kann an allen Pfadinachmittagen. Eine Übersicht findest du in unserem Jahresprogramm hier: [Download](https://pfadithierstein.ch/assets/downloads/Pfadi_Jahresprogramm.pdf)
