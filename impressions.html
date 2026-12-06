@@ -4,17 +4,6 @@ title: Eindrücke
 subtitle: Einblicke in den Pfadialltag
 ---
 
-{% assign impression_pictures = site.static_files | where: "impressions", true %}
-<ul class="photo-gallery">
-{% for image in impression_pictures %}
-  <li>
-    <a href="{{ image.path }}">
-      <img src="{{ image.path }}" alt="{{ image.basename }}" class="photo-gallery" loading="lazy" />
-    </a>
-  </li>
-{% endfor %}
-</ul>
-
 <div style="position: relative; padding-bottom: 75%; height: 0; overflow: hidden;">
   <iframe src="https://embed.ente.com/?t=F4UCRRUFPJ#CHYwoSpyBPHhFqKoj42uanbeWwuTBQ9bVRVyrwAwT2up" width="100%" frameborder="0" allowfullscreen></iframe>
 </div>
