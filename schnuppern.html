@@ -14,20 +14,22 @@ forms:
       - name: Vorname Kind
         required: true
         input_type: text
-        placeholder: Vorname
+        placeholder: Vorname Kind
 
       - name: Nachname Kind
         required: true
         input_type: text
-        placeholder: Nachname
+        placeholder: Nachname Kind
 
-      - name: Jahrgang
+      - name: Jahrgang Kind
         required: true
         input_type: text
+        placeholder: Jahrgang Kind
 
       - name: Wohnort
         required: true
         input_type: text
+        placeholder: Wohnort
 
       - name: Name Eltern
         required: true
@@ -66,4 +68,4 @@ forms:
 <br>
 {% if page.forms[0] %}{% include form.html form="1" %}{% endif %}
 <br>
-Geschnuppert werden kann an allen Pfadinachmittagen. Eine Übersicht findest du in unserem Jahresprogramm hier: [Download](https://pfadithierstein.ch/assets/downloads/Pfadi_Jahresprogramm.pdf)
+Geschnuppert werden kann an allen Pfadinachmittagen. Eine Übersicht findest du in unserem Jahresprogramm hier: <a href="https://pfadithierstein.ch/assets/downloads/Pfadi_Jahresprogramm.pdf">Download</a>
