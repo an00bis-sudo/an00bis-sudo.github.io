@@ -3,20 +3,24 @@
 ##
 # ALs
 #
+- name: Kjara
+  full_name: Alida Schmid
+  functions: 
+    - Abteilungsleiterin
+  group: Abteilungsleiter
+  contact: abteilung@pfadithierstein.ch
 
 - name: Zirpa
   full_name: Jill Raimann
   functions: 
     - Abteilungsleiterin
-    - Leiterin Wolfsstufe
   group: Abteilungsleiter
   contact: abteilung@pfadithierstein.ch
 
 - name: Licorne
   full_name: Vanessa Stadelmann
   functions:
-    - Abteilungsleiterin 
-    - Leiterin Pfadistufe
+    - Abteilungsleiterin
     - Bekleidungsstelle
   group: Abteilungsleiter
   contact: abteilung@pfadithierstein.ch
@@ -40,60 +44,39 @@
     - NVS-Komitee
   group: Wolfsstufe
 
-- name: Maki
-  full_name: Salome Schwaiger
-  functions:
-    - Leiterin
-  group: Wolfsstufe
-
-- name: Clumsy
-  full_name: Alain Ulrich
-  functions:
-    - Leiter
-  group: Wolfsstufe
-
-- name: Pepita
-  full_name: Sarina Frangi
-  functions:
-    - Leiterin
-  group: Wolfsstufe
   
 ##
 # Pfadistufe
 #
 
-- name: Zwaschpel
-  full_name: Philipp Rehmann
+- name: Rabbit
+  full_name: Benjamin Schär
   functions:
     - Stufenleiter
   group: Pfadistufe
   contact: pfadistufe@pfadithierstein.ch
 
-- name: Samsi
-  full_name: Elias Schwaiger
+- name: Clumsy
+  full_name: Alain Ulrich
   functions:
     - Leiter
   group: Pfadistufe
 
-- name: Rabbit
-  full_name: Benjamin Schär
-  functions:
-    - Leiter
-  group: Pfadistufe
-
-- name: Django
-  full_name: Lars Schürch
-  functions:
-    - Leiter
-  group: Pfadistufe
 
 ##
 # Weitere
 #
-- name: Kjara
-  full_name: Alida Schmid
+
+- name: Samsi
+  full_name: Elias Schwaiger
   functions:
-    - Hauptlagerleitung
+    - Support Lager
+  group: Weitere
+
+- name: Maki
+  full_name: Salome Schwaiger
+  functions:
+    - Support Lager
   group: Weitere
   
 - name: Skippy
